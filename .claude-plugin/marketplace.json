@@ -7,6 +7,14 @@
   "description": "Skills and plugins for students, curated by StudentSuite. Install a themed bundle in one command, or install any single entry by name.",
   "plugins": [
     {
+      "name": "raiyanyahya-superlearn-superlearn",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/raiyanyahya/Superlearn.git"
+      },
+      "description": "🌐 Builds interactive learning boards with concepts, diagrams, and runnable code."
+    },
+    {
       "name": "13riank-japanese-tutor",
       "source": {
         "source": "url",
@@ -1884,6 +1892,16 @@
       "description": "Translates foreign academic handouts into Chinese with subject glossaries."
     },
     {
+      "name": "f-o-x11-perq-skill-perq",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/f-o-x11/perq-skill.git",
+        "path": "skills/perq",
+        "ref": "main"
+      },
+      "description": "🌐 Finds verified student perks, free AI credits, and startup programs."
+    },
+    {
       "name": "yarikleto-claude-teacher-plugin",
       "source": {
         "source": "url",
@@ -2206,8 +2224,9 @@
     {
       "name": "coding-cs-bundle",
       "source": "./bundles/coding-cs-bundle",
-      "description": "Coding & CS Education skills in one install (36 skills).",
+      "description": "Coding & CS Education skills in one install (37 skills).",
       "dependencies": [
+        "raiyanyahya-superlearn-superlearn",
         "0xsarwagya-ontoly",
         "aidankinzett-claude-git-pr-skill",
         "anthropics-web-artifacts-builder",
@@ -2345,7 +2364,7 @@
     {
       "name": "college-career-bundle",
       "source": "./bundles/college-career-bundle",
-      "description": "College Applications & Career skills in one install (27 skills).",
+      "description": "College Applications & Career skills in one install (28 skills).",
       "dependencies": [
         "espindolavinicius-linkedin-growth-skill",
         "fronkt-academic-essay-reviewer",
@@ -2373,7 +2392,8 @@
         "tydev-new-10xcolleges-rec-request",
         "24kchengye-human-skill-tree-k12-exam-systems",
         "jurgendn-agent-skills-gre-quant-coach",
-        "24kchengye-human-skill-tree-university-guide"
+        "24kchengye-human-skill-tree-university-guide",
+        "f-o-x11-perq-skill-perq"
       ]
     },
     {

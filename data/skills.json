@@ -2477,5 +2477,16 @@
       "cursor",
       "copilot"
     ]
+  },
+  {
+    "name": "f-o-x11/perq-skill - perq",
+    "url": "https://github.com/f-o-x11/perq-skill/tree/main/skills/perq",
+    "description": "Finds verified student perks, free AI credits, and startup programs.",
+    "category": "College Applications & Career",
+    "marker": "external-service",
+    "supported_tools": [
+      "claude-code",
+      "cursor"
+    ]
   }
 ]
