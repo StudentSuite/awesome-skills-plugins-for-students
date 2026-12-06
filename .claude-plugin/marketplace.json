@@ -7,6 +7,14 @@
   "description": "Skills and plugins for students, curated by StudentSuite. Install a themed bundle in one command, or install any single entry by name.",
   "plugins": [
     {
+      "name": "raiyanyahya-superlearn-superlearn",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/raiyanyahya/Superlearn.git"
+      },
+      "description": "🌐 Builds interactive learning boards with concepts, diagrams, and runnable code."
+    },
+    {
       "name": "13riank-japanese-tutor",
       "source": {
         "source": "url",
@@ -1334,10 +1342,10 @@
       "description": "Acquires, cleans, analyzes, and verifies data for a news story."
     },
     {
-      "name": "markpitt-claude-skills-gcse-english-literature-tutor",
+      "name": "markpitt-claude-skills-gcse-tutors-gcse-english-literature-tutor",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/markpitt/claude-skills.git",
+        "url": "https://github.com/markpitt/claude-skills-gcse-tutors.git",
         "path": "skills/gcse-english-literature-tutor",
         "ref": "main"
       },
@@ -1384,10 +1392,10 @@
       "description": "Lists Google Groups and members via a separate `gws` CLI (requires Workspace admin rights)."
     },
     {
-      "name": "markpitt-claude-skills-gcse-physics-tutor",
+      "name": "markpitt-claude-skills-gcse-tutors-gcse-physics-tutor",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/markpitt/claude-skills.git",
+        "url": "https://github.com/markpitt/claude-skills-gcse-tutors.git",
         "path": "skills/gcse-physics-tutor",
         "ref": "main"
       },
@@ -2206,8 +2214,9 @@
     {
       "name": "coding-cs-bundle",
       "source": "./bundles/coding-cs-bundle",
-      "description": "Coding & CS Education skills in one install (36 skills).",
+      "description": "Coding & CS Education skills in one install (37 skills).",
       "dependencies": [
+        "raiyanyahya-superlearn-superlearn",
         "0xsarwagya-ontoly",
         "aidankinzett-claude-git-pr-skill",
         "anthropics-web-artifacts-builder",
@@ -2269,7 +2278,7 @@
         "cdmorozov-claude-tutors-math-tutor",
         "k-dense-ai-scientific-agent-skills-astropy",
         "beita6969-scienceclaw-neuroscience",
-        "markpitt-claude-skills-gcse-physics-tutor",
+        "markpitt-claude-skills-gcse-tutors-gcse-physics-tutor",
         "k-dense-ai-scientific-agent-skills-biopython",
         "24kchengye-human-skill-tree-k12-mathematics",
         "huanglibo389-math-olympiad-skills-math-olympiad",
@@ -2303,7 +2312,7 @@
         "onewave-ai-claude-skills-debate-simulator",
         "haowjy-creative-writing-skills-creative-writing-craft",
         "jamditis-claude-skills-journalism-data-journalism",
-        "markpitt-claude-skills-gcse-english-literature-tutor",
+        "markpitt-claude-skills-gcse-tutors-gcse-english-literature-tutor",
         "e06084-claude-screenwriting-screenwriting",
         "yha9806-academic-writing-toolkit-audit",
         "uchiha-madara-anuj-cca-mun-mun-core-protocol",
