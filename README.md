@@ -237,13 +237,14 @@ Algorithm and debugging explainers, learn-to-code starters, and CS project tooli
 Math, physics, chemistry, and data analysis helpers.
 
 <details open>
-<summary>Show 29 skills</summary>
+<summary>Show 30 skills</summary>
 
 - **[24kchengYe/human-skill-tree - k12-mathematics](https://github.com/24kchengYe/human-skill-tree/tree/master/skills/01-k12-mathematics)** - Tutors K-12 math with AP Calculus, IB Math, SAT, and A-Level exam strategies.
 - **[24kchengYe/human-skill-tree - k12-sciences](https://github.com/24kchengYe/human-skill-tree/tree/master/skills/01-k12-sciences)** - Tutors K-12 physics, chemistry, and biology through Socratic, inquiry-based questioning.
 - **[24kchengYe/human-skill-tree - medical-health-tutor](https://github.com/24kchengYe/human-skill-tree/tree/master/skills/02-medical-health-tutor)** - Tutors anatomy, physiology, and pharmacology through case-based clinical reasoning.
 - **[abelsr/Computational-Physics](https://github.com/abelsr/Computational-Physics)** - Solves physics problems with Python and Jupyter notebooks, from mechanics to electromagnetism.
 - **[beita6969/ScienceClaw - neuroscience](https://github.com/beita6969/ScienceClaw/tree/main/skills/neuroscience)** - Guides neuroscience research: brain imaging, neural modeling, cognitive experiments.
+- **[BradleyBrewington/student-ai-study-loop - socratic-handwriting-tutor](https://github.com/BradleyBrewington/student-ai-study-loop/tree/main/skills/socratic-handwriting-tutor)** - Hint-first Socratic STEM tutor for handwritten iPad notes and annotated PDFs (supports screenshots/PDFs or read-only InkDraft MCP sync).
 - **[cdmorozov/claude-tutors - math-tutor](https://github.com/cdmorozov/claude-tutors/tree/main/math-tutor)** - Explains math, probability, and statistics concepts directly, then guides practice.
 - **[chrisvoncsefalvay/claude-d3js-skill](https://github.com/chrisvoncsefalvay/claude-d3js-skill)** - Builds interactive D3.js charts, graphs, and network diagrams for data analysis and reports.
 - **[fitelson/proof-craft](https://github.com/fitelson/proof-craft)** - Writes and reviews readable proofs using standard textbook techniques.
