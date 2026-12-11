@@ -7,6 +7,7 @@
     "url": "https://github.com/StudentSuite"
   },
   "dependencies": [
+    "raiyanyahya-superlearn-superlearn",
     "0xsarwagya-ontoly",
     "aidankinzett-claude-git-pr-skill",
     "anthropics-web-artifacts-builder",
