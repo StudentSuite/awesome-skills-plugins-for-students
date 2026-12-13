@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Skills](https://img.shields.io/badge/skills-207-blue)
+![Skills](https://img.shields.io/badge/skills-206-blue)
 ![Plugins](https://img.shields.io/badge/plugins-31-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.1.0-lightgrey.svg)](CHANGELOG.md)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-%E2%9C%93-orange)
@@ -64,7 +64,7 @@ by its slug in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.js
 | STEM Subjects | 26 | `claude plugin install stem-bundle` |
 | Writing & Humanities | 29 | `claude plugin install writing-humanities-bundle` |
 | Language Learning | 20 | `claude plugin install language-learning-bundle` |
-| College Applications & Career | 27 | `claude plugin install college-career-bundle` |
+| College Applications & Career | 26 | `claude plugin install college-career-bundle` |
 | Google Workspace for Students | 21 | `claude plugin install google-workspace-bundle`¹ |
 
 Every 🔑 entry (needs a paid API key or separate account) is excluded from
@@ -100,7 +100,7 @@ see [CONTRIBUTING.md](CONTRIBUTING.md#install-bundles) for how it's kept in sync
 | 🔬 | [STEM Subjects](#stem-subjects) | 29 skills |
 | ✍️ | [Writing & Humanities](#writing--humanities) | 29 skills |
 | 🗣️ | [Language Learning](#language-learning) | 20 skills |
-| 🎓 | [College Applications & Career](#college-applications--career) | 27 skills |
+| 🎓 | [College Applications & Career](#college-applications--career) | 26 skills |
 | 🔵 | [Google Workspace for Students](#google-workspace-for-students) | 21 skills |
 | 🧩 | [Plugins](#plugins) | 31 plugins |
 
@@ -353,12 +353,12 @@ Translation practice, vocabulary drilling, and grammar correction in a target (n
 
 Personal statements, resume building, interview prep, and side-project launches.
 
-Personal-statement tools overlap here too. To pick one: **Academic-Essay-Reviewer** reviews a draft against a simulated admissions committee rather than writing one; **pscher** generates statements for Hong Kong university applications specifically; **SOP_Consultant** is scoped to grad-school statements of purpose; and **pm-claude-skills - personal-statement** drafts a university or grad-school statement from scratch around motivation and fit.
+Personal-statement tools overlap here too. To pick one: **pscher** generates statements for Hong Kong university applications specifically; **SOP_Consultant** is scoped to grad-school statements of purpose; and **pm-claude-skills - personal-statement** drafts a university or grad-school statement from scratch around motivation and fit.
 
 Several resume tools overlap here. To pick one: **tailored-resume-generator** and **resume-tailoring-skill** do plain tailoring to a single job description; **ResumeSkills** adds ATS-compatibility scoring and interview prep; **career-ops** wraps a full job-search workflow that also scores listings and tracks applications; **resume-tailor-plugin** (under [Plugins](#plugins)) is the same tailoring packaged as a full Claude Code plugin rather than a single skill; and **danielrosehill/Claude-Career-Plugin** (also under [Plugins](#plugins)) bundles resume, cover-letter, and interview-prep commands into one broader career-operations plugin.
 
 <details open>
-<summary>Show 27 skills</summary>
+<summary>Show 26 skills</summary>
 
 - **[24kchengYe/human-skill-tree - k12-exam-systems](https://github.com/24kchengYe/human-skill-tree/tree/master/skills/01-k12-exam-systems)** - Coaches SAT, ACT, AP, and IB exam strategy with error analysis and study plans.
 - **[24kchengYe/human-skill-tree - university-guide](https://github.com/24kchengYe/human-skill-tree/tree/master/skills/02-university-guide)** - Guides major choice, applications, and university planning for students.
@@ -371,7 +371,6 @@ Several resume tools overlap here. To pick one: **tailored-resume-generator** an
 - **[davila7/claude-code-templates - interactive-portfolio](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/creative-design/interactive-portfolio)** - Scaffolds a personal portfolio or project website to link from applications.
 - **[davila7/claude-code-templates - salary-negotiation-prep](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/career/salary-negotiation-prep)** - Researches market pay and drafts a salary negotiation or counter-offer script.
 - **[espindolavinicius/linkedin-growth-skill](https://github.com/espindolavinicius/linkedin-growth-skill)** - Audits and rewrites LinkedIn profiles into a monthly content calendar.
-- **[fronkt/Academic-Essay-Reviewer](https://github.com/fronkt/Academic-Essay-Reviewer)** - Reviews Common App and UC personal statements via a simulated admissions committee.
 - **[Haadhi76/SOP_Consultant](https://github.com/Haadhi76/SOP_Consultant)** - Drafts and critiques grad-school statements of purpose using genre-analysis research.
 - **[jshchnz/claude-jobs](https://github.com/jshchnz/claude-jobs)** - 🌐 Searches tech company job boards for intern and entry roles by location.
 - **[jurgendn/agent-skills - gre-quant-coach](https://github.com/jurgendn/agent-skills/tree/main/skills/test-prep/gre-quant-coach)** - Coaches GRE quant: comparison tactics, error triage, and timed drills.
