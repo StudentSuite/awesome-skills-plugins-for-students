@@ -1,13 +1,14 @@
 [
-{
-  "name": "raiyanyahya/Superlearn - superlearn",
-  "url": "https://github.com/raiyanyahya/Superlearn",
-  "description": "Builds interactive learning boards with concepts, diagrams, and runnable code.",
-  "category": "Coding & CS Education",
-  "marker": "external-service",
-  "supported_tools": ["claude-code"]
-}
-,
+  {
+    "name": "raiyanyahya/Superlearn - superlearn",
+    "url": "https://github.com/raiyanyahya/Superlearn",
+    "description": "Builds interactive learning boards with concepts, diagrams, and runnable code.",
+    "category": "Coding & CS Education",
+    "marker": "external-service",
+    "supported_tools": [
+      "claude-code"
+    ]
+  },
   {
     "name": "13rianK/japanese-tutor",
     "url": "https://github.com/13rianK/japanese-tutor",
@@ -2460,6 +2461,18 @@
     "description": "Translates foreign academic handouts into Chinese with subject glossaries.",
     "category": "Study & Productivity",
     "marker": null,
+    "supported_tools": [
+      "claude-code",
+      "cursor",
+      "copilot"
+    ]
+  },
+  {
+    "name": "healthvietnam/healthvietnam.com - lab-result-interpreter",
+    "url": "https://github.com/healthvietnam/healthvietnam.com/tree/main/skills/lab-result-interpreter",
+    "description": "Interpret routine lab panels and clinical scores across units.",
+    "category": "STEM Subjects",
+    "marker": "external-service",
     "supported_tools": [
       "claude-code",
       "cursor",
