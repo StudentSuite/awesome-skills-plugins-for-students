@@ -34,6 +34,16 @@
     ]
   },
   {
+    "name": "BradleyBrewington/student-ai-study-loop - socratic-handwriting-tutor",
+    "url": "https://github.com/BradleyBrewington/student-ai-study-loop/tree/main/skills/socratic-handwriting-tutor",
+    "description": "Finds the first error in handwritten STEM work and gives a hint without solving it.",
+    "category": "STEM Subjects",
+    "marker": null,
+    "supported_tools": [
+      "claude-code"
+    ]
+  },
+  {
     "name": "eranw2000/google-slides-skill",
     "url": "https://github.com/eranw2000/google-slides-skill",
     "description": "Redesigns Google Slides decks against branding and visually verifies output.",
@@ -98,18 +108,6 @@
     "url": "https://github.com/aidankinzett/claude-git-pr-skill",
     "description": "Runs consistent, professional GitHub pull-request reviews with pending reviews and code suggestions.",
     "category": "Coding & CS Education",
-    "marker": null,
-    "supported_tools": [
-      "claude-code",
-      "cursor",
-      "copilot"
-    ]
-  },
-  {
-    "name": "fronkt/Academic-Essay-Reviewer",
-    "url": "https://github.com/fronkt/Academic-Essay-Reviewer",
-    "description": "Reviews Common App and UC personal statements via a simulated admissions committee.",
-    "category": "College Applications & Career",
     "marker": null,
     "supported_tools": [
       "claude-code",
@@ -1770,8 +1768,8 @@
     ]
   },
   {
-    "name": "markpitt/claude-skills - gcse-english-literature-tutor",
-    "url": "https://github.com/markpitt/claude-skills/tree/main/skills/gcse-english-literature-tutor",
+    "name": "markpitt/claude-skills-gcse-tutors - gcse-english-literature-tutor",
+    "url": "https://github.com/markpitt/claude-skills-gcse-tutors/tree/main/skills/gcse-english-literature-tutor",
     "description": "Tutors GCSE English Literature essays, including unseen-poetry commentary.",
     "category": "Writing & Humanities",
     "marker": null,
@@ -1830,8 +1828,8 @@
     ]
   },
   {
-    "name": "markpitt/claude-skills - gcse-physics-tutor",
-    "url": "https://github.com/markpitt/claude-skills/tree/main/skills/gcse-physics-tutor",
+    "name": "markpitt/claude-skills-gcse-tutors - gcse-physics-tutor",
+    "url": "https://github.com/markpitt/claude-skills-gcse-tutors/tree/main/skills/gcse-physics-tutor",
     "description": "Tutors GCSE Physics across AQA, Edexcel, OCR, and WJEC syllabuses.",
     "category": "STEM Subjects",
     "marker": null,

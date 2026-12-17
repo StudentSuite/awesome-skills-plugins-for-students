@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Skills](https://img.shields.io/badge/skills-206-blue)
+![Skills](https://img.shields.io/badge/skills-207-blue)
 ![Plugins](https://img.shields.io/badge/plugins-31-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.1.0-lightgrey.svg)](CHANGELOG.md)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-%E2%9C%93-orange)
@@ -60,11 +60,11 @@ by its slug in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.js
 | --- | :-: | --- |
 | IB & IGCSE Coursework | 11 | `claude plugin install ib-igcse-bundle` |
 | Study & Productivity | 29 | `claude plugin install study-productivity-bundle` |
-| Coding & CS Education | 36 | `claude plugin install coding-cs-bundle` |
-| STEM Subjects | 26 | `claude plugin install stem-bundle` |
+| Coding & CS Education | 37 | `claude plugin install coding-cs-bundle` |
+| STEM Subjects | 27 | `claude plugin install stem-bundle` |
 | Writing & Humanities | 29 | `claude plugin install writing-humanities-bundle` |
 | Language Learning | 20 | `claude plugin install language-learning-bundle` |
-| College Applications & Career | 27 | `claude plugin install college-career-bundle` |
+| College Applications & Career | 26 | `claude plugin install college-career-bundle` |
 | Google Workspace for Students | 21 | `claude plugin install google-workspace-bundle`¹ |
 
 Every 🔑 entry (needs a paid API key or separate account) is excluded from
@@ -96,11 +96,11 @@ see [CONTRIBUTING.md](CONTRIBUTING.md#install-bundles) for how it's kept in sync
 | :-: | --- | :-: |
 | 📚 | [IB & IGCSE Coursework](#ib--igcse-coursework) | 11 skills |
 | 🗂️ | [Study & Productivity](#study--productivity) | 33 skills |
-| 💻 | [Coding & CS Education](#coding--cs-education) | 36 skills |
-| 🔬 | [STEM Subjects](#stem-subjects) | 29 skills |
+| 💻 | [Coding & CS Education](#coding--cs-education) | 37 skills |
+| 🔬 | [STEM Subjects](#stem-subjects) | 30 skills |
 | ✍️ | [Writing & Humanities](#writing--humanities) | 29 skills |
 | 🗣️ | [Language Learning](#language-learning) | 20 skills |
-| 🎓 | [College Applications & Career](#college-applications--career) | 27 skills |
+| 🎓 | [College Applications & Career](#college-applications--career) | 26 skills |
 | 🔵 | [Google Workspace for Students](#google-workspace-for-students) | 21 skills |
 | 🧩 | [Plugins](#plugins) | 31 plugins |
 
@@ -189,7 +189,7 @@ Three entries generate exam-prep material with no prior note on how they differ.
 Algorithm and debugging explainers, learn-to-code starters, and CS project tooling.
 
 <details open>
-<summary>Show 36 skills</summary>
+<summary>Show 37 skills</summary>
 
 - **[0xsarwagya/ontoly](https://github.com/0xsarwagya/ontoly)** - Maps codebases into graph-backed architecture evidence.
 - **[actionbook/rust-skills - m14-mental-model](https://github.com/actionbook/rust-skills/tree/main/skills/m14-mental-model)** - Explains Rust ownership and borrowing with analogies, for learners coming from other languages.
@@ -217,6 +217,7 @@ Algorithm and debugging explainers, learn-to-code starters, and CS project tooli
 - **[openai/jupyter-notebook](https://officialskills.sh/openai/skills/jupyter-notebook)** - Creates clean, reproducible Jupyter notebooks for experiments and tutorials, essential for data science coursework.
 - **[Project-A-L-I-C-E/Skills-ADHD-mentor - adhd-algorithms-tutor](https://github.com/Project-A-L-I-C-E/Skills-ADHD-mentor/tree/main/skills/adhd-algorithms-tutor)** - Explains algorithms and Big-O complexity one concept at a time.
 - **[Project-A-L-I-C-E/Skills-ADHD-mentor - adhd-comp-arch-tutor](https://github.com/Project-A-L-I-C-E/Skills-ADHD-mentor/tree/main/skills/adhd-comp-arch-tutor)** - Tutors RISC-V computer architecture one layer at a time.
+- **[raiyanyahya/Superlearn - superlearn](https://github.com/raiyanyahya/Superlearn)** - 🌐 Builds interactive learning boards with concepts, diagrams, and runnable code.
 - **[rwgb/vibe-guardrails - save-points](https://github.com/rwgb/vibe-guardrails/tree/main/skills/save-points)** - Teaches git commits and branches from zero as project save points.
 - **[shauryagangrade/intent-drift-skill](https://github.com/shauryagangrade/intent-drift-skill)** - Detects when AI-assisted coding drifts from the original goal and prompts you to re-align.
 - **[sickn33/agentic-awesome-skills - code-documentation-code-explain](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/code-documentation-code-explain)** - Explains complex code through narratives, visual diagrams, and step-by-step breakdowns.
@@ -244,7 +245,7 @@ Math, physics, chemistry, and data analysis helpers.
 - **[24kchengYe/human-skill-tree - medical-health-tutor](https://github.com/24kchengYe/human-skill-tree/tree/master/skills/02-medical-health-tutor)** - Tutors anatomy, physiology, and pharmacology through case-based clinical reasoning.
 - **[abelsr/Computational-Physics](https://github.com/abelsr/Computational-Physics)** - Solves physics problems with Python and Jupyter notebooks, from mechanics to electromagnetism.
 - **[beita6969/ScienceClaw - neuroscience](https://github.com/beita6969/ScienceClaw/tree/main/skills/neuroscience)** - Guides neuroscience research: brain imaging, neural modeling, cognitive experiments.
-- **[BradleyBrewington/student-ai-study-loop - socratic-handwriting-tutor](https://github.com/BradleyBrewington/student-ai-study-loop/tree/main/skills/socratic-handwriting-tutor)** - Hint-first Socratic STEM tutor for handwritten iPad notes and annotated PDFs (supports screenshots/PDFs or read-only InkDraft MCP sync).
+- **[BradleyBrewington/student-ai-study-loop - socratic-handwriting-tutor](https://github.com/BradleyBrewington/student-ai-study-loop/tree/main/skills/socratic-handwriting-tutor)** - Finds the first error in handwritten STEM work and gives a hint without solving it.
 - **[cdmorozov/claude-tutors - math-tutor](https://github.com/cdmorozov/claude-tutors/tree/main/math-tutor)** - Explains math, probability, and statistics concepts directly, then guides practice.
 - **[chrisvoncsefalvay/claude-d3js-skill](https://github.com/chrisvoncsefalvay/claude-d3js-skill)** - Builds interactive D3.js charts, graphs, and network diagrams for data analysis and reports.
 - **[fitelson/proof-craft](https://github.com/fitelson/proof-craft)** - Writes and reviews readable proofs using standard textbook techniques.
@@ -260,7 +261,7 @@ Math, physics, chemistry, and data analysis helpers.
 - **[K-Dense-AI/scientific-agent-skills - astropy](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/astropy)** - Solves astrophysics problems with Astropy: coordinates, cosmology, FITS, WCS.
 - **[K-Dense-AI/scientific-agent-skills - biopython](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/biopython)** - Runs Biopython for sequence analysis, BLAST searches, and phylogenetics.
 - **[K-Dense-AI/scientific-agent-skills - uncertainty-and-units](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/uncertainty-and-units)** - Propagates measurement uncertainty and checks units in lab calculations.
-- **[markpitt/claude-skills - gcse-physics-tutor](https://github.com/markpitt/claude-skills/tree/main/skills/gcse-physics-tutor)** - Tutors GCSE Physics across AQA, Edexcel, OCR, and WJEC syllabuses.
+- **[markpitt/claude-skills-gcse-tutors - gcse-physics-tutor](https://github.com/markpitt/claude-skills-gcse-tutors/tree/main/skills/gcse-physics-tutor)** - Tutors GCSE Physics across AQA, Edexcel, OCR, and WJEC syllabuses.
 - **[openai/spreadsheet](https://officialskills.sh/openai/skills/spreadsheet)** - Creates, edits, analyzes, and visualizes spreadsheets with formulas, handy for physics data tables and chemistry calculations.
 - **[somenssarkar/gurukul-ai - gurukul-ai-physics](https://github.com/somenssarkar/gurukul-ai/tree/main/.claude/skills/gurukul-ai-physics)** - Tutors physics concepts via Socratic questioning, diagrams, and misconception checks.
 - **[Stab-Rabbit-coding/SecureControllers - statics-and-dynamics](https://github.com/Stab-Rabbit-coding/SecureControllers/tree/main/.claude/skills/statics-and-dynamics)** - Solves statics and rigid-body dynamics problems with free-body diagrams.
@@ -299,7 +300,7 @@ Four entries overlap on planning and drafting a paper with no prior note on how 
 - **[jamditis/claude-skills-journalism - data-journalism](https://github.com/jamditis/claude-skills-journalism/tree/master/journalism-core/skills/data-journalism)** - Acquires, cleans, analyzes, and verifies data for a news story.
 - **[kgraph57/paper-writer-skill](https://github.com/kgraph57/paper-writer-skill)** - Drafts IMRAD-structured scientific manuscripts, useful for lab reports and write-ups.
 - **[lishix520/academic-paper-skills](https://github.com/lishix520/academic-paper-skills)** - Plans and drafts academic papers through reviewer-simulated quality checkpoints.
-- **[markpitt/claude-skills - gcse-english-literature-tutor](https://github.com/markpitt/claude-skills/tree/main/skills/gcse-english-literature-tutor)** - Tutors GCSE English Literature essays, including unseen-poetry commentary.
+- **[markpitt/claude-skills-gcse-tutors - gcse-english-literature-tutor](https://github.com/markpitt/claude-skills-gcse-tutors/tree/main/skills/gcse-english-literature-tutor)** - Tutors GCSE English Literature essays, including unseen-poetry commentary.
 - **[Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills)** - Skill package for planning and writing research papers.
 - **[NeoLabHQ/context-engineering-kit - write-concisely](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/docs/skills/write-concisely)** - Applies *The Elements of Style* principles to tighten essays and cut wordiness.
 - **[OneWave-AI/claude-skills - debate-simulator](https://github.com/OneWave-AI/claude-skills/tree/main/debate-simulator)** - Runs structured debates with opposing personas: openings, rebuttals, cross-exam, closings.
@@ -353,12 +354,12 @@ Translation practice, vocabulary drilling, and grammar correction in a target (n
 
 Personal statements, resume building, interview prep, and side-project launches.
 
-Personal-statement tools overlap here too. To pick one: **Academic-Essay-Reviewer** reviews a draft against a simulated admissions committee rather than writing one; **pscher** generates statements for Hong Kong university applications specifically; **SOP_Consultant** is scoped to grad-school statements of purpose; and **pm-claude-skills - personal-statement** drafts a university or grad-school statement from scratch around motivation and fit.
+Personal-statement tools overlap here too. To pick one: **pscher** generates statements for Hong Kong university applications specifically; **SOP_Consultant** is scoped to grad-school statements of purpose; and **pm-claude-skills - personal-statement** drafts a university or grad-school statement from scratch around motivation and fit.
 
 Several resume tools overlap here. To pick one: **tailored-resume-generator** and **resume-tailoring-skill** do plain tailoring to a single job description; **ResumeSkills** adds ATS-compatibility scoring and interview prep; **career-ops** wraps a full job-search workflow that also scores listings and tracks applications; **resume-tailor-plugin** (under [Plugins](#plugins)) is the same tailoring packaged as a full Claude Code plugin rather than a single skill; and **danielrosehill/Claude-Career-Plugin** (also under [Plugins](#plugins)) bundles resume, cover-letter, and interview-prep commands into one broader career-operations plugin.
 
 <details open>
-<summary>Show 27 skills</summary>
+<summary>Show 26 skills</summary>
 
 - **[24kchengYe/human-skill-tree - k12-exam-systems](https://github.com/24kchengYe/human-skill-tree/tree/master/skills/01-k12-exam-systems)** - Coaches SAT, ACT, AP, and IB exam strategy with error analysis and study plans.
 - **[24kchengYe/human-skill-tree - university-guide](https://github.com/24kchengYe/human-skill-tree/tree/master/skills/02-university-guide)** - Guides major choice, applications, and university planning for students.
@@ -371,7 +372,6 @@ Several resume tools overlap here. To pick one: **tailored-resume-generator** an
 - **[davila7/claude-code-templates - interactive-portfolio](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/creative-design/interactive-portfolio)** - Scaffolds a personal portfolio or project website to link from applications.
 - **[davila7/claude-code-templates - salary-negotiation-prep](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/career/salary-negotiation-prep)** - Researches market pay and drafts a salary negotiation or counter-offer script.
 - **[espindolavinicius/linkedin-growth-skill](https://github.com/espindolavinicius/linkedin-growth-skill)** - Audits and rewrites LinkedIn profiles into a monthly content calendar.
-- **[fronkt/Academic-Essay-Reviewer](https://github.com/fronkt/Academic-Essay-Reviewer)** - Reviews Common App and UC personal statements via a simulated admissions committee.
 - **[Haadhi76/SOP_Consultant](https://github.com/Haadhi76/SOP_Consultant)** - Drafts and critiques grad-school statements of purpose using genre-analysis research.
 - **[jshchnz/claude-jobs](https://github.com/jshchnz/claude-jobs)** - 🌐 Searches tech company job boards for intern and entry roles by location.
 - **[jurgendn/agent-skills - gre-quant-coach](https://github.com/jurgendn/agent-skills/tree/main/skills/test-prep/gre-quant-coach)** - Coaches GRE quant: comparison tactics, error triage, and timed drills.
