@@ -826,6 +826,14 @@
       "description": "Proofreads papers against APA 7th edition rules with inline corrections."
     },
     {
+      "name": "prathamtaneja0-adhd-notes",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/PrathamTaneja0/adhd-notes.git"
+      },
+      "description": "🔑 Writes ADHD-friendly exam notes with quizzes and diagrams into Notion."
+    },
+    {
       "name": "seanzor-claude-speed-reader",
       "source": {
         "source": "url",
@@ -2190,7 +2198,7 @@
     {
       "name": "study-productivity-bundle",
       "source": "./bundles/study-productivity-bundle",
-      "description": "Study & Productivity skills in one install (30 skills; 4 paid-key skills excluded, install separately).",
+      "description": "Study & Productivity skills in one install (30 skills; 5 paid-key skills excluded, install separately).",
       "dependencies": [
         "anthropics-docx",
         "anthropics-internal-comms",
