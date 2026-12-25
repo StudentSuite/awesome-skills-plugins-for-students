@@ -34,6 +34,16 @@
     ]
   },
   {
+    "name": "BradleyBrewington/student-ai-study-loop - socratic-handwriting-tutor",
+    "url": "https://github.com/BradleyBrewington/student-ai-study-loop/tree/main/skills/socratic-handwriting-tutor",
+    "description": "Finds the first error in handwritten STEM work and gives a hint without solving it.",
+    "category": "STEM Subjects",
+    "marker": null,
+    "supported_tools": [
+      "claude-code"
+    ]
+  },
+  {
     "name": "eranw2000/google-slides-skill",
     "url": "https://github.com/eranw2000/google-slides-skill",
     "description": "Redesigns Google Slides decks against branding and visually verifies output.",
