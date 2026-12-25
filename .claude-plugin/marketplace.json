@@ -1894,6 +1894,16 @@
       "description": "Translates foreign academic handouts into Chinese with subject glossaries."
     },
     {
+      "name": "taz33m-learnly-sh-learnly",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Taz33m/learnly.sh.git",
+        "path": "skills/learnly",
+        "ref": "main"
+      },
+      "description": "🌐 Teaches your class on a live whiteboard, then marks your answers."
+    },
+    {
       "name": "yarikleto-claude-teacher-plugin",
       "source": {
         "source": "url",
@@ -2180,7 +2190,7 @@
     {
       "name": "study-productivity-bundle",
       "source": "./bundles/study-productivity-bundle",
-      "description": "Study & Productivity skills in one install (29 skills; 4 paid-key skills excluded, install separately).",
+      "description": "Study & Productivity skills in one install (30 skills; 4 paid-key skills excluded, install separately).",
       "dependencies": [
         "anthropics-docx",
         "anthropics-internal-comms",
@@ -2210,7 +2220,8 @@
         "zyx1121-i-have-dyslexia",
         "thiagoigfraga-active-reading-adhd-audhd",
         "inviscat-mnemonic-skill",
-        "koloyaaa-academic-translation-toolkit-foreign-academic-translator-lite"
+        "koloyaaa-academic-translation-toolkit-foreign-academic-translator-lite",
+        "taz33m-learnly-sh-learnly"
       ]
     },
     {

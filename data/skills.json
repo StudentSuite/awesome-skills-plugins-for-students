@@ -2475,5 +2475,13 @@
       "cursor",
       "copilot"
     ]
+  },
+  {
+    "name": "Taz33m/learnly.sh - learnly",
+    "url": "https://github.com/Taz33m/learnly.sh/tree/main/skills/learnly",
+    "description": "Teaches your class on a live whiteboard, then marks your answers.",
+    "category": "Study & Productivity",
+    "marker": "external-service",
+    "supported_tools": ["claude-code"]
   }
 ]
