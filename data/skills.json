@@ -1108,6 +1108,18 @@
     ]
   },
   {
+    "name": "PrathamTaneja0/adhd-notes",
+    "url": "https://github.com/PrathamTaneja0/adhd-notes",
+    "description": "Writes ADHD-friendly exam notes with quizzes and diagrams into Notion.",
+    "category": "Study & Productivity",
+    "marker": "requires-key",
+    "supported_tools": [
+      "claude-code",
+      "cursor",
+      "copilot"
+    ]
+  },
+  {
     "name": "SeanZoR/claude-speed-reader",
     "url": "https://github.com/SeanZoR/claude-speed-reader",
     "description": "Speed-reads long responses at 600+ WPM using RSVP with ORP highlighting.",
