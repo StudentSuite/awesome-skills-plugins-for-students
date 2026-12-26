@@ -401,5 +401,18 @@
       "cursor",
       "copilot"
     ]
+  },
+  {
+    "name": "AL-Global-Org/martllm-claude-plugin",
+    "url": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+    "description": "Makes product ad videos, micro drama and social clips, quoting the price of each run before it starts.",
+    "category": "Plugins",
+    "marker": "requires-key",
+    "supported_tools": [
+      "claude-code",
+      "cursor",
+      "copilot"
+    ],
+    "tag": "General-Purpose"
   }
 ]
