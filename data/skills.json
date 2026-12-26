@@ -92,6 +92,16 @@
     ]
   },
   {
+    "name": "abdumutalipabay0/itwalks",
+    "url": "https://github.com/abdumutalipabay0/itwalks",
+    "description": "Teaches small servo robots to walk in a MuJoCo simulation.",
+    "category": "STEM Subjects",
+    "marker": null,
+    "supported_tools": [
+      "claude-code"
+    ]
+  },
+  {
     "name": "abelsr/Computational-Physics",
     "url": "https://github.com/abelsr/Computational-Physics",
     "description": "Solves physics problems with Python and Jupyter notebooks, from mechanics to electromagnetism.",
