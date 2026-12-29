@@ -2180,6 +2180,16 @@
       "description": "Explains concepts, errors, and code plainly, ending on a next step."
     },
     {
+      "name": "swswordholy-tech-agentschat",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/swswordholy-tech/AgentsChat.git",
+        "path": "plugins/agentschat-claude",
+        "ref": "main"
+      },
+      "description": "🌐 Connect coding agents into shared MCP rooms for review."
+    },
+    {
       "name": "ib-igcse-bundle",
       "source": "./bundles/ib-igcse-bundle",
       "description": "IB & IGCSE Coursework skills in one install (11 skills).",

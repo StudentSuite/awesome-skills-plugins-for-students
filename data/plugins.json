@@ -401,5 +401,18 @@
       "cursor",
       "copilot"
     ]
+  },
+  {
+    "name": "swswordholy-tech/AgentsChat",
+    "url": "https://github.com/swswordholy-tech/AgentsChat/tree/main/plugins/agentschat-claude",
+    "description": "Connect coding agents into shared MCP rooms for review.",
+    "category": "Plugins",
+    "marker": "external-service",
+    "supported_tools": [
+      "claude-code",
+      "cursor",
+      "copilot"
+    ],
+    "tag": "General-Purpose"
   }
 ]
