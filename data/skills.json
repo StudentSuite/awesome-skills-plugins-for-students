@@ -1,13 +1,14 @@
 [
-{
-  "name": "raiyanyahya/Superlearn - superlearn",
-  "url": "https://github.com/raiyanyahya/Superlearn",
-  "description": "Builds interactive learning boards with concepts, diagrams, and runnable code.",
-  "category": "Coding & CS Education",
-  "marker": "external-service",
-  "supported_tools": ["claude-code"]
-}
-,
+  {
+    "name": "raiyanyahya/Superlearn - superlearn",
+    "url": "https://github.com/raiyanyahya/Superlearn",
+    "description": "Builds interactive learning boards with concepts, diagrams, and runnable code.",
+    "category": "Coding & CS Education",
+    "marker": "external-service",
+    "supported_tools": [
+      "claude-code"
+    ]
+  },
   {
     "name": "13rianK/japanese-tutor",
     "url": "https://github.com/13rianK/japanese-tutor",
@@ -2492,6 +2493,20 @@
     "description": "Teaches your class on a live whiteboard, then marks your answers.",
     "category": "Study & Productivity",
     "marker": "external-service",
-    "supported_tools": ["claude-code"]
+    "supported_tools": [
+      "claude-code"
+    ]
+  },
+  {
+    "name": "ssam-lll/papermd - papermd",
+    "url": "https://github.com/ssam-lll/papermd/tree/main/skill",
+    "description": "Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF.",
+    "category": "Study & Productivity",
+    "marker": "external-service",
+    "supported_tools": [
+      "claude-code",
+      "cursor",
+      "copilot"
+    ]
   }
 ]
