@@ -8,6 +8,11 @@ software), but releases are still tagged so changes are easy to point to.
 
 ## [Unreleased]
 
+### Removed (2026-12-29 dead links)
+
+- `yylo-dev/yylo-skills` `ledger-tasks-yylo`, `plan-ledger-tasks-yylo` and `understand-project-yylo`: the folders now return 404. The repository has new skills under other names, which are welcome as new suggestions.
+- `zyx1121/i-have-dyslexia`: the repository returns 404.
+
 ### Updated (2026-11-22 renamed plugin)
 
 - `alirezarezvani/claude-skills - research/deep-research` (Plugins, Research) is now `research/meta-research`. The upstream repository renamed the folder on 2026-11-02 ("rename deep-research to meta-research"), so the old URL returned 404 and failed the dead-link check (#344, #345). Checked on 2026-11-22: the new folder exists and its plugin manifest describes the same pipeline the entry lists (multi-source research for high-stakes questions, at least three independent sources per thesis, no fabricated citations), MIT, repository not archived. The verification date carries over unchanged. Closes #344. Closes #345.
