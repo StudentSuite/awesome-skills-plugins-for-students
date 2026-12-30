@@ -1914,6 +1914,14 @@
       "description": "🌐 Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF."
     },
     {
+      "name": "transcriptfetch-youtube-transcript-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/TranscriptFetch/youtube-transcript-skill.git"
+      },
+      "description": "🔑 Fetches timestamped YouTube transcripts for lecture notes and revision."
+    },
+    {
       "name": "yarikleto-claude-teacher-plugin",
       "source": {
         "source": "url",
@@ -2200,7 +2208,7 @@
     {
       "name": "study-productivity-bundle",
       "source": "./bundles/study-productivity-bundle",
-      "description": "Study & Productivity skills in one install (31 skills; 4 paid-key skills excluded, install separately).",
+      "description": "Study & Productivity skills in one install (31 skills; 5 paid-key skills excluded, install separately).",
       "dependencies": [
         "anthropics-docx",
         "anthropics-internal-comms",
