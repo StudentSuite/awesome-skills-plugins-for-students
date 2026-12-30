@@ -172,7 +172,7 @@ Three entries generate exam-prep material with no prior note on how they differ.
 - **[SeanZoR/claude-speed-reader](https://github.com/SeanZoR/claude-speed-reader)** - Speed-reads long responses at 600+ WPM using RSVP with ORP highlighting.
 - **[sickn33/agentic-awesome-skills - bulletmind](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/bulletmind)** - Converts any input into clean hierarchical bullet points for note-taking and summarization.
 - **[sickn33/agentic-awesome-skills - examprep-ai](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/examprep-ai)** - Converts syllabi, past papers, or notes into a ranked High Score Roadmap with MCQs and question prediction.
-- **[ssam-lll/papermd - papermd](https://github.com/ssam-lll/papermd/tree/main/skill)** - 🌐 Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF.
+- **[ssam-lll/papermd-skill - papermd](https://github.com/ssam-lll/papermd-skill/tree/main/skill)** - 🌐 Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF.
 - **[Taz33m/learnly.sh - learnly](https://github.com/Taz33m/learnly.sh/tree/main/skills/learnly)** - 🌐 Teaches your class on a live whiteboard, then marks your answers.
 - **[thiagoigfraga/active-reading-adhd-audhd](https://github.com/thiagoigfraga/active-reading-adhd-audhd)** - Coaches active reading with chunked recall, Feynman checks, and flashcards.
 - **[tubeagentkit/youtube-transcript-skills - youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript)** - 🔑 Fetches YouTube lecture transcripts for notes, summaries, and quizzes.

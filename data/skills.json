@@ -2488,8 +2488,8 @@
     ]
   },
   {
-    "name": "ssam-lll/papermd - papermd",
-    "url": "https://github.com/ssam-lll/papermd/tree/main/skill",
+    "name": "ssam-lll/papermd-skill - papermd",
+    "url": "https://github.com/ssam-lll/papermd-skill/tree/main/skill",
     "description": "Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF.",
     "category": "Study & Productivity",
     "marker": "external-service",
