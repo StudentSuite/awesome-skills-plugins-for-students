@@ -2168,7 +2168,7 @@
     {
       "name": "study-productivity-bundle",
       "source": "./bundles/study-productivity-bundle",
-      "description": "Study & Productivity skills in one install (31 skills; 5 paid-key skills excluded, install separately).",
+      "description": "Study & Productivity skills in one install (28 skills; 5 paid-key skills excluded, install separately).",
       "dependencies": [
         "anthropics-docx",
         "anthropics-internal-comms",
