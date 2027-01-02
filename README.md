@@ -11,7 +11,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Skills](https://img.shields.io/badge/skills-209-blue)
+![Skills](https://img.shields.io/badge/skills-210-blue)
 ![Plugins](https://img.shields.io/badge/plugins-31-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.1.0-lightgrey.svg)](CHANGELOG.md)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-%E2%9C%93-orange)
@@ -95,7 +95,7 @@ see [CONTRIBUTING.md](CONTRIBUTING.md#install-bundles) for how it's kept in sync
 | | Section | Count |
 | :-: | --- | :-: |
 | 📚 | [IB & IGCSE Coursework](#ib--igcse-coursework) | 11 skills |
-| 🗂️ | [Study & Productivity](#study--productivity) | 35 skills |
+| 🗂️ | [Study & Productivity](#study--productivity) | 36 skills |
 | 💻 | [Coding & CS Education](#coding--cs-education) | 37 skills |
 | 🔬 | [STEM Subjects](#stem-subjects) | 30 skills |
 | ✍️ | [Writing & Humanities](#writing--humanities) | 29 skills |
@@ -144,7 +144,7 @@ Several spaced-repetition study tools overlap here. To pick one: **hluaguo/learn
 Three entries generate exam-prep material with no prior note on how they differ. **sickn33/agentic-awesome-skills - examprep-ai** (this section) ranks syllabus topics into a scored roadmap with MCQs and question prediction; **pinakdhabu/Exam-prompt** (this section) generates exam answers, notes, and study plans for any university; and **HashemALSKKkAF/exam-prep-mcq** (under [Google Workspace for Students](#google-workspace-for-students)) turns study material into an MCQ quiz delivered as a Google Form.
 
 <details open>
-<summary>Show 35 skills</summary>
+<summary>Show 36 skills</summary>
 
 - **[0x-man/mindmap-skill](https://github.com/0x-man/mindmap-skill)** - Generates interactive mind maps and concept maps from notes, topics, or documents.
 - **[Agents365-ai/zotero-cli-ai - zotero-cli](https://github.com/Agents365-ai/zotero-cli-ai/tree/main/skill/zotero-cli)** - 🔑 Imports, organizes, tags, and generates bibliographies from a Zotero library.
@@ -175,6 +175,7 @@ Three entries generate exam-prep material with no prior note on how they differ.
 - **[ssam-lll/papermd-skill - papermd](https://github.com/ssam-lll/papermd-skill/tree/main/skill)** - 🌐 Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF.
 - **[Taz33m/learnly.sh - learnly](https://github.com/Taz33m/learnly.sh/tree/main/skills/learnly)** - 🌐 Teaches your class on a live whiteboard, then marks your answers.
 - **[thiagoigfraga/active-reading-adhd-audhd](https://github.com/thiagoigfraga/active-reading-adhd-audhd)** - Coaches active reading with chunked recall, Feynman checks, and flashcards.
+- **[TranscriptFetch/youtube-transcript-skill](https://github.com/TranscriptFetch/youtube-transcript-skill)** - 🔑 Fetches timestamped YouTube transcripts for lecture notes and revision.
 - **[tubeagentkit/youtube-transcript-skills - youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript)** - 🔑 Fetches YouTube lecture transcripts for notes, summaries, and quizzes.
 - **[yylo-dev/yylo-skills - ledger-tasks-yylo](https://github.com/yylo-dev/yylo-skills/tree/main/skills/ledger-tasks-yylo)** - Retrieves and manages YYLO Ledger tasks, records, and dependencies.
 - **[yylo-dev/yylo-skills - plan-ledger-tasks-yylo](https://github.com/yylo-dev/yylo-skills/tree/main/skills/plan-ledger-tasks-yylo)** - Breaks big projects into requirements and sized, tracked agent tasks.

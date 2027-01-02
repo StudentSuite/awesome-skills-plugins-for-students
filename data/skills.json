@@ -2498,5 +2498,17 @@
       "cursor",
       "copilot"
     ]
+  },
+  {
+    "name": "TranscriptFetch/youtube-transcript-skill",
+    "url": "https://github.com/TranscriptFetch/youtube-transcript-skill",
+    "description": "Fetches timestamped YouTube transcripts for lecture notes and revision.",
+    "category": "Study & Productivity",
+    "marker": "requires-key",
+    "supported_tools": [
+      "claude-code",
+      "cursor",
+      "copilot"
+    ]
   }
 ]
