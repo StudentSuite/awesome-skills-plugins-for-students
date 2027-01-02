@@ -1904,10 +1904,10 @@
       "description": "🌐 Teaches your class on a live whiteboard, then marks your answers."
     },
     {
-      "name": "ssam-lll-papermd-papermd",
+      "name": "ssam-lll-papermd-skill-papermd",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/ssam-lll/papermd.git",
+        "url": "https://github.com/ssam-lll/papermd-skill.git",
         "path": "skill",
         "ref": "main"
       },
@@ -2232,7 +2232,7 @@
         "inviscat-mnemonic-skill",
         "koloyaaa-academic-translation-toolkit-foreign-academic-translator-lite",
         "taz33m-learnly-sh-learnly",
-        "ssam-lll-papermd-papermd"
+        "ssam-lll-papermd-skill-papermd"
       ]
     },
     {
