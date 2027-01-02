@@ -1505,18 +1505,6 @@
     ]
   },
   {
-    "name": "yylo-dev/yylo-skills - plan-ledger-tasks-yylo",
-    "url": "https://github.com/yylo-dev/yylo-skills/tree/main/skills/plan-ledger-tasks-yylo",
-    "description": "Breaks big projects into requirements and sized, tracked agent tasks.",
-    "category": "Study & Productivity",
-    "marker": null,
-    "supported_tools": [
-      "claude-code",
-      "cursor",
-      "copilot"
-    ]
-  },
-  {
     "name": "noamseg/interview-coach-skill",
     "url": "https://github.com/noamseg/interview-coach-skill",
     "description": "Coaches networking outreach, informational-interview requests, and referral asks for job seekers.",
@@ -1581,30 +1569,6 @@
     "url": "https://github.com/somenssarkar/gurukul-ai/tree/main/.claude/skills/gurukul-ai-physics",
     "description": "Tutors physics concepts via Socratic questioning, diagrams, and misconception checks.",
     "category": "STEM Subjects",
-    "marker": null,
-    "supported_tools": [
-      "claude-code",
-      "cursor",
-      "copilot"
-    ]
-  },
-  {
-    "name": "yylo-dev/yylo-skills - understand-project-yylo",
-    "url": "https://github.com/yylo-dev/yylo-skills/tree/main/skills/understand-project-yylo",
-    "description": "Inspects architecture, dependencies, and validation loops before planning a change.",
-    "category": "Coding & CS Education",
-    "marker": null,
-    "supported_tools": [
-      "claude-code",
-      "cursor",
-      "copilot"
-    ]
-  },
-  {
-    "name": "yylo-dev/yylo-skills - ledger-tasks-yylo",
-    "url": "https://github.com/yylo-dev/yylo-skills/tree/main/skills/ledger-tasks-yylo",
-    "description": "Retrieves and manages YYLO Ledger tasks, records, and dependencies.",
-    "category": "Study & Productivity",
     "marker": null,
     "supported_tools": [
       "claude-code",
@@ -2184,18 +2148,6 @@
     "url": "https://github.com/human-avatar/skills-for-humanity/tree/main/skills/s4h-writing-technical",
     "description": "Writes and audits technical documentation for gaps and clarity.",
     "category": "Writing & Humanities",
-    "marker": null,
-    "supported_tools": [
-      "claude-code",
-      "cursor",
-      "copilot"
-    ]
-  },
-  {
-    "name": "zyx1121/i-have-dyslexia",
-    "url": "https://github.com/zyx1121/i-have-dyslexia/tree/main/skills/i-have-dyslexia",
-    "description": "Reformats AI replies into short, skimmable, fixed-layout text for dyslexic readers.",
-    "category": "Study & Productivity",
     "marker": null,
     "supported_tools": [
       "claude-code",

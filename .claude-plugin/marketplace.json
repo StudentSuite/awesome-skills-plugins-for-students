@@ -1132,16 +1132,6 @@
       "description": "Writes HSK-leveled Chinese graded readers chapter by chapter with vocabulary validation."
     },
     {
-      "name": "yylo-dev-yylo-skills-plan-ledger-tasks-yylo",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/yylo-dev/yylo-skills.git",
-        "path": "skills/plan-ledger-tasks-yylo",
-        "ref": "main"
-      },
-      "description": "Breaks big projects into requirements and sized, tracked agent tasks."
-    },
-    {
       "name": "noamseg-interview-coach-skill",
       "source": {
         "source": "url",
@@ -1196,26 +1186,6 @@
         "ref": "main"
       },
       "description": "Tutors physics concepts via Socratic questioning, diagrams, and misconception checks."
-    },
-    {
-      "name": "yylo-dev-yylo-skills-understand-project-yylo",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/yylo-dev/yylo-skills.git",
-        "path": "skills/understand-project-yylo",
-        "ref": "main"
-      },
-      "description": "Inspects architecture, dependencies, and validation loops before planning a change."
-    },
-    {
-      "name": "yylo-dev-yylo-skills-ledger-tasks-yylo",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/yylo-dev/yylo-skills.git",
-        "path": "skills/ledger-tasks-yylo",
-        "ref": "main"
-      },
-      "description": "Retrieves and manages YYLO Ledger tasks, records, and dependencies."
     },
     {
       "name": "agamm-claude-code-owasp-owasp-security",
@@ -1674,16 +1644,6 @@
         "ref": "main"
       },
       "description": "Writes and audits technical documentation for gaps and clarity."
-    },
-    {
-      "name": "zyx1121-i-have-dyslexia",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/zyx1121/i-have-dyslexia.git",
-        "path": "skills/i-have-dyslexia",
-        "ref": "main"
-      },
-      "description": "Reformats AI replies into short, skimmable, fixed-layout text for dyslexic readers."
     },
     {
       "name": "jurgendn-agent-skills-gre-quant-coach",
@@ -2208,7 +2168,7 @@
     {
       "name": "study-productivity-bundle",
       "source": "./bundles/study-productivity-bundle",
-      "description": "Study & Productivity skills in one install (31 skills; 5 paid-key skills excluded, install separately).",
+      "description": "Study & Productivity skills in one install (28 skills; 5 paid-key skills excluded, install separately).",
       "dependencies": [
         "anthropics-docx",
         "anthropics-internal-comms",
@@ -2228,14 +2188,11 @@
         "sickn33-agentic-awesome-skills-bulletmind",
         "sickn33-agentic-awesome-skills-examprep-ai",
         "zarazhangrui-frontend-slides",
-        "yylo-dev-yylo-skills-plan-ledger-tasks-yylo",
         "finewood2008-centaurai-team-team-project-tracker",
-        "yylo-dev-yylo-skills-ledger-tasks-yylo",
         "jellypod-inc-school-skills-lecture-to-study-guide",
         "eddiebelaval-squire-habit-tracker",
         "jeromewang6066-syllabus-reader-skill",
         "kleinpanic-canvas-lms",
-        "zyx1121-i-have-dyslexia",
         "thiagoigfraga-active-reading-adhd-audhd",
         "inviscat-mnemonic-skill",
         "koloyaaa-academic-translation-toolkit-foreign-academic-translator-lite",
@@ -2246,7 +2203,7 @@
     {
       "name": "coding-cs-bundle",
       "source": "./bundles/coding-cs-bundle",
-      "description": "Coding & CS Education skills in one install (37 skills).",
+      "description": "Coding & CS Education skills in one install (36 skills).",
       "dependencies": [
         "raiyanyahya-superlearn-superlearn",
         "0xsarwagya-ontoly",
@@ -2273,7 +2230,6 @@
         "nickcrew-claude-cortex-regex-master",
         "yappologistic-csharp-tutor-csharp-oop",
         "mayakas-claude-bash-tutor-skill",
-        "yylo-dev-yylo-skills-understand-project-yylo",
         "agamm-claude-code-owasp-owasp-security",
         "fn-jakubkarp-dsa-tutor",
         "actionbook-rust-skills-m14-mental-model",
