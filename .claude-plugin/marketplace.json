@@ -1864,14 +1864,22 @@
       "description": "🌐 Teaches your class on a live whiteboard, then marks your answers."
     },
     {
-      "name": "ssam-lll-papermd-papermd",
+      "name": "ssam-lll-papermd-skill-papermd",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/ssam-lll/papermd.git",
+        "url": "https://github.com/ssam-lll/papermd-skill.git",
         "path": "skill",
         "ref": "main"
       },
       "description": "🌐 Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF."
+    },
+    {
+      "name": "transcriptfetch-youtube-transcript-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/TranscriptFetch/youtube-transcript-skill.git"
+      },
+      "description": "🔑 Fetches timestamped YouTube transcripts for lecture notes and revision."
     },
     {
       "name": "yarikleto-claude-teacher-plugin",
@@ -2160,7 +2168,7 @@
     {
       "name": "study-productivity-bundle",
       "source": "./bundles/study-productivity-bundle",
-      "description": "Study & Productivity skills in one install (28 skills; 4 paid-key skills excluded, install separately).",
+      "description": "Study & Productivity skills in one install (31 skills; 5 paid-key skills excluded, install separately).",
       "dependencies": [
         "anthropics-docx",
         "anthropics-internal-comms",
@@ -2189,7 +2197,7 @@
         "inviscat-mnemonic-skill",
         "koloyaaa-academic-translation-toolkit-foreign-academic-translator-lite",
         "taz33m-learnly-sh-learnly",
-        "ssam-lll-papermd-papermd"
+        "ssam-lll-papermd-skill-papermd"
       ]
     },
     {
