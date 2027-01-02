@@ -33,6 +33,16 @@
       "description": "Tutors K-12 physics, chemistry, and biology through Socratic, inquiry-based questioning."
     },
     {
+      "name": "bradleybrewington-student-ai-study-loop-socratic-handwriting-tutor",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/BradleyBrewington/student-ai-study-loop.git",
+        "path": "skills/socratic-handwriting-tutor",
+        "ref": "main"
+      },
+      "description": "Finds the first error in handwritten STEM work and gives a hint without solving it."
+    },
+    {
       "name": "eranw2000-google-slides-skill",
       "source": {
         "source": "url",
@@ -1884,6 +1894,34 @@
       "description": "Translates foreign academic handouts into Chinese with subject glossaries."
     },
     {
+      "name": "taz33m-learnly-sh-learnly",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Taz33m/learnly.sh.git",
+        "path": "skills/learnly",
+        "ref": "main"
+      },
+      "description": "🌐 Teaches your class on a live whiteboard, then marks your answers."
+    },
+    {
+      "name": "ssam-lll-papermd-skill-papermd",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ssam-lll/papermd-skill.git",
+        "path": "skill",
+        "ref": "main"
+      },
+      "description": "🌐 Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF."
+    },
+    {
+      "name": "transcriptfetch-youtube-transcript-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/TranscriptFetch/youtube-transcript-skill.git"
+      },
+      "description": "🔑 Fetches timestamped YouTube transcripts for lecture notes and revision."
+    },
+    {
       "name": "yarikleto-claude-teacher-plugin",
       "source": {
         "source": "url",
@@ -2170,7 +2208,7 @@
     {
       "name": "study-productivity-bundle",
       "source": "./bundles/study-productivity-bundle",
-      "description": "Study & Productivity skills in one install (29 skills; 4 paid-key skills excluded, install separately).",
+      "description": "Study & Productivity skills in one install (31 skills; 5 paid-key skills excluded, install separately).",
       "dependencies": [
         "anthropics-docx",
         "anthropics-internal-comms",
@@ -2200,7 +2238,9 @@
         "zyx1121-i-have-dyslexia",
         "thiagoigfraga-active-reading-adhd-audhd",
         "inviscat-mnemonic-skill",
-        "koloyaaa-academic-translation-toolkit-foreign-academic-translator-lite"
+        "koloyaaa-academic-translation-toolkit-foreign-academic-translator-lite",
+        "taz33m-learnly-sh-learnly",
+        "ssam-lll-papermd-skill-papermd"
       ]
     },
     {
@@ -2250,9 +2290,10 @@
     {
       "name": "stem-bundle",
       "source": "./bundles/stem-bundle",
-      "description": "STEM Subjects skills in one install (26 skills; 3 paid-key skills excluded, install separately).",
+      "description": "STEM Subjects skills in one install (27 skills; 3 paid-key skills excluded, install separately).",
       "dependencies": [
         "24kchengye-human-skill-tree-k12-sciences",
+        "bradleybrewington-student-ai-study-loop-socratic-handwriting-tutor",
         "abelsr-computational-physics",
         "chrisvoncsefalvay-claude-d3js-skill",
         "ghutchis-chem-skill",

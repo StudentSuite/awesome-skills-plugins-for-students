@@ -8,6 +8,7 @@
   },
   "dependencies": [
     "24kchengye-human-skill-tree-k12-sciences",
+    "bradleybrewington-student-ai-study-loop-socratic-handwriting-tutor",
     "abelsr-computational-physics",
     "chrisvoncsefalvay-claude-d3js-skill",
     "ghutchis-chem-skill",

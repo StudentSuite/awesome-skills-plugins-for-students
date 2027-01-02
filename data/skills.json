@@ -1,13 +1,14 @@
 [
-{
-  "name": "raiyanyahya/Superlearn - superlearn",
-  "url": "https://github.com/raiyanyahya/Superlearn",
-  "description": "Builds interactive learning boards with concepts, diagrams, and runnable code.",
-  "category": "Coding & CS Education",
-  "marker": "external-service",
-  "supported_tools": ["claude-code"]
-}
-,
+  {
+    "name": "raiyanyahya/Superlearn - superlearn",
+    "url": "https://github.com/raiyanyahya/Superlearn",
+    "description": "Builds interactive learning boards with concepts, diagrams, and runnable code.",
+    "category": "Coding & CS Education",
+    "marker": "external-service",
+    "supported_tools": [
+      "claude-code"
+    ]
+  },
   {
     "name": "13rianK/japanese-tutor",
     "url": "https://github.com/13rianK/japanese-tutor",
@@ -31,6 +32,16 @@
       "cursor",
       "copilot",
       "gemini-cli"
+    ]
+  },
+  {
+    "name": "BradleyBrewington/student-ai-study-loop - socratic-handwriting-tutor",
+    "url": "https://github.com/BradleyBrewington/student-ai-study-loop/tree/main/skills/socratic-handwriting-tutor",
+    "description": "Finds the first error in handwritten STEM work and gives a hint without solving it.",
+    "category": "STEM Subjects",
+    "marker": null,
+    "supported_tools": [
+      "claude-code"
     ]
   },
   {
@@ -2460,6 +2471,40 @@
     "description": "Translates foreign academic handouts into Chinese with subject glossaries.",
     "category": "Study & Productivity",
     "marker": null,
+    "supported_tools": [
+      "claude-code",
+      "cursor",
+      "copilot"
+    ]
+  },
+  {
+    "name": "Taz33m/learnly.sh - learnly",
+    "url": "https://github.com/Taz33m/learnly.sh/tree/main/skills/learnly",
+    "description": "Teaches your class on a live whiteboard, then marks your answers.",
+    "category": "Study & Productivity",
+    "marker": "external-service",
+    "supported_tools": [
+      "claude-code"
+    ]
+  },
+  {
+    "name": "ssam-lll/papermd-skill - papermd",
+    "url": "https://github.com/ssam-lll/papermd-skill/tree/main/skill",
+    "description": "Compiles Markdown with LaTeX, Mermaid, and charts into APA 7, IEEE, or Basic DOCX/PDF.",
+    "category": "Study & Productivity",
+    "marker": "external-service",
+    "supported_tools": [
+      "claude-code",
+      "cursor",
+      "copilot"
+    ]
+  },
+  {
+    "name": "TranscriptFetch/youtube-transcript-skill",
+    "url": "https://github.com/TranscriptFetch/youtube-transcript-skill",
+    "description": "Fetches timestamped YouTube transcripts for lecture notes and revision.",
+    "category": "Study & Productivity",
+    "marker": "requires-key",
     "supported_tools": [
       "claude-code",
       "cursor",
